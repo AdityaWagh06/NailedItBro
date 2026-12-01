@@ -25,7 +25,7 @@ const SERVICE_META = {
   'ai-qr': {
     badgeIcon: '✨',
     metric: '< 1.8s',
-    metricLabel: 'AI & QR WORKFLOWS',
+    metricLabel: 'AI WORKFLOWS',
     image: '/ai_automation.webp',
   },
   social: {

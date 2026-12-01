@@ -315,7 +315,7 @@ export default function Hero({ ready }) {
                 <span className="growth-hero__box-tag-pill">Games</span>
               </div>
               <span className="growth-hero__box-tag-pill">Mobile Apps</span>
-              <span className="growth-hero__box-tag-pill">AI &amp; QR Automation</span>
+              <span className="growth-hero__box-tag-pill">AI Automation</span>
               <span className="growth-hero__box-tag-pill">Social Media</span>
               <span className="growth-hero__box-tag-pill">CRM Dashboards</span>
             </div>
@@ -367,7 +367,7 @@ export default function Hero({ ready }) {
           <span className="growth-hero__mobile-tag">Websites</span>
           <span className="growth-hero__mobile-tag">Games</span>
           <span className="growth-hero__mobile-tag">Mobile Apps</span>
-          <span className="growth-hero__mobile-tag">AI &amp; QR Automation</span>
+          <span className="growth-hero__mobile-tag">AI Automation</span>
           <span className="growth-hero__mobile-tag">Social Media</span>
           <span className="growth-hero__mobile-tag">CRM Dashboards</span>
         </div>
