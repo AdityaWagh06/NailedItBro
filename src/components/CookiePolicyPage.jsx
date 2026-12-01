@@ -31,7 +31,7 @@ export default function CookiePolicyPage({ onNavigate }) {
             Cookie <span className="policy-hero__title-accent">Policy</span>
           </h1>
           <p className="policy-hero__meta">
-            NailedItBro &nbsp;·&nbsp; Effective date: November 7, 2026
+            NailedItBro &nbsp;·&nbsp; Effective date: December 2, 2026
           </p>
         </div>
       </header>
@@ -41,7 +41,7 @@ export default function CookiePolicyPage({ onNavigate }) {
         <div className="policy-content__container">
           {/* Introductory Lead */}
           <p className="policy-lead">
-            This Cookie Policy explains how NailedItBro (&quot;we&quot;, &quot;us&quot;) uses cookies and similar technologies when you visit our website, <a href="https://naileditbro.com" className="policy-link">naileditbro.com</a>. It should be read together with our <a href="#privacy" onClick={(e) => { e.preventDefault(); onNavigate ? onNavigate('#privacy') : (window.location.hash = '#privacy'); }} className="policy-link">Privacy Policy</a>, which explains how we handle your personal information.
+            This Cookie Policy explains what cookies and similar technologies are used when you visit <a href="https://naileditbro.com" className="policy-link">naileditbro.com</a>, operated by NailedItBro (&quot;we&quot;, &quot;us&quot;), a remote-first digital product studio based in Maharashtra, India. It should be read alongside our <a href="#privacy" onClick={(e) => { e.preventDefault(); onNavigate ? onNavigate('#privacy') : (window.location.hash = '#privacy'); }} className="policy-link">Privacy Policy</a>.
           </p>
 
           <div className="policy-sections">
@@ -49,103 +49,78 @@ export default function CookiePolicyPage({ onNavigate }) {
             <section className="policy-item">
               <h2 className="policy-heading">1. What are cookies?</h2>
               <p>
-                Cookies are small text files that a website saves on your device when you visit it. They help the website work properly, remember your choices, and give us information about how the website is used. In this policy, &quot;cookies&quot; also includes similar technologies such as pixels, tags and local storage.
+                Cookies are small text files that a website or its hosting provider can store on your browser when you visit a page. Similar browser technologies include local storage and session storage.
               </p>
             </section>
 
-            {/* 2. How we use cookies */}
+            {/* 2. What we actually use (and do not use) */}
             <section className="policy-item">
-              <h2 className="policy-heading">2. How we use cookies</h2>
-              <p>We use cookies for the following purposes:</p>
+              <h2 className="policy-heading">2. What cookies we actually use</h2>
+              <p>
+                <strong>We do not use analytics cookies, advertising pixels or cross-site tracking cookies.</strong> Specifically, we do not load Google Analytics, Meta Pixel, LinkedIn Insight Tag or behavioral ad trackers on this website.
+              </p>
               <ul className="policy-list">
                 <li>
-                  <strong>Essential cookies:</strong> Needed for the website to load, stay secure and remember your cookie choices. The website cannot work properly without them, so they cannot be switched off.
+                  <strong>Strictly necessary hosting &amp; security:</strong> Our website is hosted on Vercel. Standard technical request data (such as your IP address, browser type and requested URL) and any strictly necessary edge/security cookies handled by the hosting infrastructure are used solely to deliver the site reliably, load assets and protect against abuse or automated attacks.
                 </li>
                 <li>
-                  <strong>Analytics cookies:</strong> Help us understand how visitors find and use our website, such as which pages are viewed and where errors happen, so we can improve it. We may use analytics services such as Google Analytics for this.
-                </li>
-                <li>
-                  <strong>Functional cookies:</strong> Remember choices you make, such as your preferences, so the website works the way you expect.
-                </li>
-                <li>
-                  <strong>Marketing cookies:</strong> Help us measure how well our advertising works and show relevant NailedItBro content on other platforms. We may use tools such as the Meta Pixel or the LinkedIn Insight Tag for this.
+                  <strong>No tracking or profiling:</strong> We do not drop persistent marketing or analytics cookies on your device, and we do not track your browsing across other websites.
                 </li>
               </ul>
               <p className="policy-note">
-                We use analytics, functional and marketing cookies only where you have agreed, if the law requires your agreement.
+                Because we use only strictly necessary infrastructure to serve the website and do not run non-essential analytics or marketing cookies, no cookie consent banner is required. If we ever add optional analytics or marketing tools in the future, we will update this policy and ask for your consent before loading them where required by law.
               </p>
             </section>
 
-            {/* 3. Cookies from other companies */}
+            {/* 3. External assets and outbound links */}
             <section className="policy-item">
-              <h2 className="policy-heading">3. Cookies from other companies</h2>
+              <h2 className="policy-heading">3. External assets &amp; outbound links</h2>
               <p>
-                Some cookies are set by other companies, such as analytics providers and social media platforms, when you use our website. These are called third-party cookies. The companies that set them control how they work and have their own privacy policies.
+                To display typography and 3D visuals, the website loads static assets from external CDNs (Google Fonts, Fontshare and Google&apos;s model-viewer CDN). Those requests transmit standard browser headers needed to fetch the files.
               </p>
-            </section>
-
-            {/* 4. How long cookies last */}
-            <section className="policy-item">
-              <h2 className="policy-heading">4. How long cookies last</h2>
               <p>
-                Session cookies are deleted when you close your browser. Persistent cookies stay on your device until they expire or you delete them. Different cookies last for different lengths of time, from a single visit to a couple of years, depending on their purpose.
+                Our website also links to external sites—such as LinkedIn, Instagram, Facebook, WhatsApp and live client project demos. When you click an external link, you leave our site and the destination platform&apos;s own cookie and privacy policies apply.
               </p>
             </section>
 
-            {/* 5. Managing your cookie choices */}
+            {/* 4. Managing cookies in your browser */}
             <section className="policy-item">
-              <h2 className="policy-heading">5. Managing your cookie choices</h2>
-              <p>You are in control of the cookies we use.</p>
+              <h2 className="policy-heading">4. Managing cookies in your browser</h2>
+              <p>You can control or clear cookies and site data at any time through your device or browser:</p>
               <ul className="policy-list">
                 <li>
-                  <strong>On our website:</strong> Where the law requires it, you can accept, reject or choose which categories of cookies to allow when you first visit, and you can change your choice at any time through our cookie settings.
+                  <strong>In your browser:</strong> Most browsers let you view, block or delete cookies and site storage in their privacy settings. Blocking strictly necessary network/security features may affect how some sites load.
                 </li>
                 <li>
-                  <strong>In your browser:</strong> Most browsers let you block or delete cookies. Check your browser&apos;s help pages to learn how. If you block essential cookies, parts of the website may not work properly.
-                </li>
-                <li>
-                  <strong>On your device:</strong> Your phone or tablet may let you limit ad tracking in its settings.
-                </li>
-                <li>
-                  <strong>With privacy signals:</strong> Where the law requires it, we treat a Global Privacy Control signal from your browser as a request to opt out of marketing cookies.
+                  <strong>On your device:</strong> Your phone, tablet or browser privacy settings also let you limit third-party storage or send Global Privacy Control (GPC) signals.
                 </li>
               </ul>
-              <p className="policy-note">
-                Some providers also offer their own opt-out tools, which you can find in their privacy policies.
-              </p>
             </section>
 
-            {/* 6. Embedded content and social media */}
+            {/* 5. Personal information */}
             <section className="policy-item">
-              <h2 className="policy-heading">6. Embedded content and social media</h2>
+              <h2 className="policy-heading">5. Personal information</h2>
               <p>
-                Some pages may include embedded content such as videos, maps, or social media buttons and feeds. When this content loads, the provider may set its own cookies. We do not control them, so please check the provider&apos;s own policy.
+                For details on how we handle inquiry, client and B2B outreach data, please read our <a href="#privacy" onClick={(e) => { e.preventDefault(); onNavigate ? onNavigate('#privacy') : (window.location.hash = '#privacy'); }} className="policy-link">Privacy Policy</a>.
               </p>
             </section>
 
-            {/* 7. Personal information */}
+            {/* 6. Changes to this policy */}
             <section className="policy-item">
-              <h2 className="policy-heading">7. Personal information</h2>
+              <h2 className="policy-heading">6. Changes to this policy</h2>
               <p>
-                Cookies may collect information such as your IP address, browser and device type, and the pages you visit. We use this information only as described in our <a href="#privacy" onClick={(e) => { e.preventDefault(); onNavigate ? onNavigate('#privacy') : (window.location.hash = '#privacy'); }} className="policy-link">Privacy Policy</a>.
+                We may update this policy if we change our website infrastructure or start using new tools. The latest version will always appear on this page with the updated date at the top.
               </p>
             </section>
 
-            {/* 8. Changes to this policy */}
-            <section className="policy-item">
-              <h2 className="policy-heading">8. Changes to this policy</h2>
-              <p>
-                We may update this policy from time to time, for example when we change the tools we use. The latest version will always be on this page, with the effective date at the top.
-              </p>
-            </section>
-
-            {/* 9. Contact us */}
+            {/* 7. Contact us */}
             <section className="policy-item policy-item--contact">
-              <h2 className="policy-heading">9. Contact us</h2>
+              <h2 className="policy-heading">7. Contact us</h2>
               <p>If you have questions about cookies or this policy, contact us:</p>
               <div className="policy-contact-simple">
                 <p><strong>NailedItBro</strong></p>
                 <p>Email: <a href={`mailto:${EMAIL}`} className="policy-link">{EMAIL}</a></p>
+                <p>Operating Base: Remote-first studio · Maharashtra, India</p>
               </div>
             </section>
           </div>
@@ -172,4 +147,3 @@ export default function CookiePolicyPage({ onNavigate }) {
     </article>
   )
 }
-

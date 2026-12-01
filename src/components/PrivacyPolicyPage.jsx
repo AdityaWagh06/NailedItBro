@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage({ onNavigate }) {
             Privacy <span className="policy-hero__title-accent">Policy</span>
           </h1>
           <p className="policy-hero__meta">
-            NailedItBro &nbsp;·&nbsp; Effective date: November 7, 2026
+            NailedItBro &nbsp;·&nbsp; Effective date: December 2, 2026
           </p>
         </div>
       </header>
@@ -41,7 +41,7 @@ export default function PrivacyPolicyPage({ onNavigate }) {
         <div className="policy-content__container">
           {/* Introductory Lead */}
           <p className="policy-lead">
-            NailedItBro respects your privacy. This policy explains what personal information we collect through our website, <a href="https://naileditbro.com" className="policy-link">naileditbro.com</a>, and our social channels, how we use it, and the choices you have. NailedItBro is a digital product agency working with clients worldwide.
+            NailedItBro respects your privacy. This policy explains what personal information we collect through our website (<a href="https://naileditbro.com" className="policy-link">naileditbro.com</a>), our social channels, and publicly available business sources for B2B outreach, how we use and store it, and the choices you have. NailedItBro is a remote-first digital product studio based in Maharashtra, India, working with clients worldwide.
           </p>
 
           <div className="policy-sections">
@@ -54,6 +54,9 @@ export default function PrivacyPolicyPage({ onNavigate }) {
                 </li>
                 <li>
                   <strong>Messages and project details:</strong> Anything you send us by email, WhatsApp or social media, such as your company, requirements, budget or files.
+                </li>
+                <li>
+                  <strong>B2B outreach &amp; prospect data (Article 14 UK/EU GDPR notice):</strong> For relevant business-to-business outreach, we collect publicly available or directory-listed business contact information—specifically names, business/work email addresses, business phone numbers, company names, roles and public profile links—from <strong>Google Maps, Instagram, Apollo, Clutch and Contra</strong>.
                 </li>
                 <li>
                   <strong>Billing details:</strong> If you become a client, the information we need to send invoices and receive payment. We do not store full card numbers.
@@ -69,33 +72,33 @@ export default function PrivacyPolicyPage({ onNavigate }) {
 
             {/* 2. How we use your information */}
             <section className="policy-item">
-              <h2 className="policy-heading">2. How we use your information</h2>
+              <h2 className="policy-heading">2. How we use your information &amp; legal bases</h2>
               <p>We use your information to:</p>
               <ul className="policy-list">
-                <li>Reply to your inquiries and prepare proposals;</li>
+                <li>Reply to your inquiries and prepare proposals (contractual necessity / steps prior to a contract);</li>
+                <li>Conduct relevant B2B outreach to businesses and professionals whose public profiles or listings match the design, engineering or automation services we provide (our <strong>legitimate interest</strong> in growing our studio, balanced against your right to opt out at any time);</li>
                 <li>Deliver and support the services you hire us for;</li>
                 <li>Send invoices, process payments and keep business records;</li>
-                <li>Send updates about NailedItBro, where you have agreed or the law allows (you can opt out anytime);</li>
-                <li>Keep the website secure and improve it;</li>
-                <li>Meet our legal obligations.</li>
+                <li>Send updates about NailedItBro, where you have agreed or the law allows;</li>
+                <li>Keep the website secure and improve it, and meet our legal obligations.</li>
               </ul>
               <p className="policy-note">
-                Where the law requires a legal basis, we rely on your consent, our need to respond to your request or perform a contract, our legitimate business interests, and legal obligations.
+                <strong>How to opt out of B2B outreach:</strong> You can object or opt out at any time by replying &quot;unsubscribe&quot; or &quot;opt out&quot; to any outreach email, or by emailing <a href={`mailto:${EMAIL}`} className="policy-link">{EMAIL}</a>. When you opt out, we immediately stop outreach and place your email on a suppression list (or delete your record upon request).
               </p>
             </section>
 
-            {/* 3. How we share your information */}
+            {/* 3. How we share and store your information */}
             <section className="policy-item">
-              <h2 className="policy-heading">3. How we share your information</h2>
-              <p>We do not sell your personal information. We share it only with:</p>
+              <h2 className="policy-heading">3. Tools we use &amp; how we share your information</h2>
+              <p>We do not sell your personal information. To run our studio, CRM and website, we store and process data using trusted third-party tools and service providers:</p>
               <ul className="policy-list">
-                <li>Service providers that help us run our business, such as website hosting, email, communication, analytics, scheduling, payment and accounting tools;</li>
-                <li>Professional advisers, such as lawyers and accountants;</li>
-                <li>Authorities, when the law requires it;</li>
-                <li>A future owner of our business, if we are ever sold or merged.</li>
+                <li><strong>Email, outreach &amp; productivity:</strong> Titan Mail, Google Workspace, Google Sheets and Apollo;</li>
+                <li><strong>Website hosting &amp; CRM database:</strong> Vercel (website hosting and edge delivery) and MongoDB (our internal CRM database);</li>
+                <li><strong>Supporting services:</strong> Payment, banking and accounting tools when you become a client;</li>
+                <li><strong>Advisers &amp; legal requirements:</strong> Professional advisers (lawyers, accountants) or authorities when required by law, or a successor if our business is ever transferred or merged.</li>
               </ul>
               <p className="policy-note">
-                These providers may use your information only to provide services to us.
+                These providers act as our service providers / data processors and may process your information only to provide services to us.
               </p>
             </section>
 
@@ -137,19 +140,29 @@ export default function PrivacyPolicyPage({ onNavigate }) {
             {/* 8. How long we keep your information */}
             <section className="policy-item">
               <h2 className="policy-heading">8. How long we keep your information</h2>
-              <p>
-                We keep your information only as long as we need it for the purposes above or to meet legal and tax requirements. After that, we delete or anonymize it.
-              </p>
+              <p>We keep personal information only for as long as needed for the purpose it was collected:</p>
+              <ul className="policy-list">
+                <li><strong>B2B outreach leads:</strong> Leads that do not reply or engage are deleted after <strong>12 months</strong>. If you ask to opt out, we retain only a minimal do-not-contact record (your email address) to ensure we do not message you again.</li>
+                <li><strong>Website inquiries &amp; proposals:</strong> Kept for up to <strong>24 months</strong> after our last communication unless a project begins or you ask us to delete them sooner.</li>
+                <li><strong>Client, invoice &amp; tax records:</strong> Retained for up to <strong>8 years</strong> as required under Indian accounting and tax laws.</li>
+              </ul>
             </section>
 
             {/* 9. Your rights */}
             <section className="policy-item">
-              <h2 className="policy-heading">9. Your rights</h2>
+              <h2 className="policy-heading">9. Your rights (UK/EU GDPR &amp; India DPDP Act)</h2>
               <p>
-                Depending on where you live, you may have the right to access, correct or delete your personal information, object to or restrict how we use it, receive a copy of it, and withdraw your consent at any time. You may also complain to your local data protection authority.
+                Depending on where you live—including under the <strong>UK GDPR</strong>, <strong>EU GDPR</strong>, and <strong>India&apos;s Digital Personal Data Protection (DPDP) Act, 2023</strong>—you have rights regarding your personal data:
               </p>
+              <ul className="policy-list">
+                <li><strong>Access &amp; summary:</strong> Request confirmation of whether we hold your data and receive a copy of it;</li>
+                <li><strong>Correction &amp; completion:</strong> Ask us to correct inaccurate or incomplete personal information;</li>
+                <li><strong>Erasure (&quot;right to be forgotten&quot;):</strong> Ask us to delete your personal information when it is no longer needed or where you withdraw consent;</li>
+                <li><strong>Objection &amp; opt-out:</strong> Object to B2B outreach or processing based on legitimate interests at any time;</li>
+                <li><strong>Withdraw consent &amp; grievance redressal:</strong> Withdraw consent at any time, nominate another person to exercise rights in the event of death or incapacity (under the DPDP Act), and raise a complaint with our Grievance Desk or your local data protection authority (such as the UK ICO, your EU supervisory authority, or the Data Protection Board of India).</li>
+              </ul>
               <p>
-                To make a request, email us at <a href={`mailto:${EMAIL}`} className="policy-link">{EMAIL}</a>. We may need to verify your identity first, and we will respond within the time the law requires.
+                To exercise any of these rights, email <a href={`mailto:${EMAIL}`} className="policy-link">{EMAIL}</a>. We may verify your identity before acting on your request and will respond within 30 days (or earlier where required by law).
               </p>
             </section>
 
@@ -177,13 +190,14 @@ export default function PrivacyPolicyPage({ onNavigate }) {
               </p>
             </section>
 
-            {/* 13. Contact us */}
+            {/* 13. Contact us & Grievance Redressal */}
             <section className="policy-item policy-item--contact">
-              <h2 className="policy-heading">13. Contact us</h2>
-              <p>If you have questions or requests about this policy, contact us:</p>
+              <h2 className="policy-heading">13. Contact us &amp; grievance contact</h2>
+              <p>If you have questions, opt-out requests, data rights inquiries, or grievances under India&apos;s DPDP Act or UK/EU GDPR, contact our Privacy &amp; Grievance Desk:</p>
               <div className="policy-contact-simple">
-                <p><strong>NailedItBro</strong></p>
+                <p><strong>NailedItBro — Privacy &amp; Grievance Desk</strong></p>
                 <p>Email: <a href={`mailto:${EMAIL}`} className="policy-link">{EMAIL}</a></p>
+                <p>Operating Base: Remote-first studio · Maharashtra, India</p>
               </div>
             </section>
           </div>
