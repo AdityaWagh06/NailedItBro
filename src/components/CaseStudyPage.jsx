@@ -322,7 +322,7 @@ const CASE_STUDY_DATA = {
 
 export default function CaseStudyPage({ slug, onNavigate }) {
   const currentSlug = slug || 'creme-and-whisk'
-  const project = PROJECTS.find((p) => p.slug === currentSlug) || PROJECTS[0]
+  const project = PROJECTS.find((p) => p.slug === currentSlug) || PROJECTS.find((p) => p.caseStudy !== false)
   const data = CASE_STUDY_DATA[project.slug] || CASE_STUDY_DATA['creme-and-whisk']
 
   // Find next project in circular order

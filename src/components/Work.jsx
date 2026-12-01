@@ -118,7 +118,7 @@ export default function Work() {
                 {/* Card Meta & Details */}
                 <div className="work__card-meta">
                   <div className="work__card-top-bar">
-                    <span className="work__card-badge">0{i + 1} / 0{PROJECTS.length}</span>
+                    <span className="work__card-badge">{String(i + 1).padStart(2, '0')} / {String(PROJECTS.length).padStart(2, '0')}</span>
                     <span className="work__card-kind">{p.kind}</span>
                   </div>
 
