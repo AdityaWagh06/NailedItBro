@@ -31,7 +31,7 @@ export default function TermsConditionsPage({ onNavigate }) {
             Terms &amp; <span className="policy-hero__title-accent">Conditions</span>
           </h1>
           <p className="policy-hero__meta">
-            NailedItBro &nbsp;·&nbsp; Effective date: November 7, 2026
+            NailedItBro &nbsp;·&nbsp; Effective date: December 2, 2026
           </p>
         </div>
       </header>
@@ -49,10 +49,10 @@ export default function TermsConditionsPage({ onNavigate }) {
             <section className="policy-item">
               <h2 className="policy-heading">1. About us and these terms</h2>
               <p>
-                NailedItBro (&quot;we&quot;, &quot;us&quot;) is a digital product agency. We offer website development, mobile application development, game development, social media management, CRM dashboards, brand identity and digital presence services.
+                NailedItBro (&quot;we&quot;, &quot;us&quot;) is a remote-first digital product studio operating from Maharashtra, India. We offer website development, mobile application development, game development, AI automation, smart QR systems, social media management, CRM dashboards, brand identity and digital presence, and Google and Meta ads services.
               </p>
               <p>
-                By using the website or engaging us, you agree to these terms. You confirm that you are at least 18 years old and, if you act for a business, that you have the authority to bind it (&quot;you&quot;). If you do not agree, please do not use the website or our services.
+                For client engagements, the specific contracting details, billing particulars and correspondence address are set out in the applicable written Project Agreement or invoice. By using the website or engaging us, you agree to these terms. You confirm that you are at least 18 years old and, if you act for a business, that you have the authority to bind it (&quot;you&quot;). If you do not agree, please do not use the website or our services.
               </p>
             </section>
 
@@ -123,11 +123,14 @@ export default function TermsConditionsPage({ onNavigate }) {
             {/* 8. Fees, taxes and payment */}
             <section className="policy-item">
               <h2 className="policy-heading">8. Fees, taxes and payment</h2>
-              <p>Fees, payment schedule and currency are set out in the Project Agreement or invoice.</p>
+              <p>
+                We quote and invoice in <strong>USD</strong> for international clients and <strong>INR</strong> for Indian clients, unless a Project Agreement states another currency. Accepted payment methods are <strong>bank transfer, PayPal and Wise</strong> (as specified on your invoice).
+              </p>
               <ul className="policy-list">
+                <li><strong>Default payment schedule:</strong> Unless a Project Agreement specifies another schedule, payments follow a <strong>50% / 30% / 20%</strong> milestone structure—<strong>50%</strong> upfront before work begins, <strong>30%</strong> at the mid-project design/development milestone, and <strong>20%</strong> prior to final launch or handover of final files and source code.</li>
                 <li>Invoices are due within 7 days unless they say otherwise.</li>
-                <li>You pay any bank, transfer and currency conversion charges, so that we receive the full invoiced amount.</li>
-                <li>Fees do not include taxes or duties (such as VAT or sales tax), or third-party costs such as hosting, domains, software licenses, app store fees, stock assets and ad spend, unless we say otherwise.</li>
+                <li>You pay any bank, transfer, platform and currency conversion charges, so that we receive the full invoiced amount.</li>
+                <li><strong>Taxes &amp; GST:</strong> Fees do not include taxes or duties (such as VAT, sales tax or withholding tax), or third-party costs such as hosting, domains, software licenses, app store fees, stock assets and ad spend, unless we say otherwise. Once NailedItBro (or its contracting entity) is registered for Goods and Services Tax (GST), GST will be charged in addition to the quoted fees where required by Indian law.</li>
                 <li>If you dispute an invoice, tell us within 7 days with your reasons and pay the undisputed part on time.</li>
                 <li>We may pause work and hold back final files, source code and account handover until all due amounts are paid. Late payment charges may apply as stated in the Project Agreement.</li>
                 <li>Advance payments are non-refundable once work has started, unless we agree otherwise in writing.</li>
@@ -199,11 +202,11 @@ export default function TermsConditionsPage({ onNavigate }) {
               </p>
             </section>
 
-            {/* 16. Social media management */}
+            {/* 16. Social media management and paid ads */}
             <section className="policy-item">
-              <h2 className="policy-heading">16. Social media management</h2>
+              <h2 className="policy-heading">16. Social media management &amp; Google and Meta ads</h2>
               <p>
-                You remain the owner of your accounts and give us only the access we need. Where the platform allows it, please use official admin or partner access instead of sharing passwords. You must approve content where we ask, and you are responsible for content you approve or ask us to post. Platforms can change their rules, reduce reach or suspend accounts at any time, and we are not responsible for that. Advertising budgets are paid by you directly to the platform.
+                Where we manage your social media accounts or run Google and Meta ad campaigns, you remain the owner of your accounts and grant us only the access needed—using official admin or partner access rather than sharing passwords whenever the platform supports it. You must review and approve content, ad copy and creatives where requested, and you remain responsible for material you approve or ask us to publish. Platforms can update rules, reject ads, reduce reach or suspend accounts at any time, and we are not responsible for those platform actions. All advertising budgets and media spend are paid by you directly to Google, Meta or the relevant platform.
               </p>
             </section>
 
@@ -280,7 +283,7 @@ export default function TermsConditionsPage({ onNavigate }) {
             <section className="policy-item">
               <h2 className="policy-heading">24. Governing law and disputes</h2>
               <p>
-                These terms and any Project Agreement are governed by the laws of India, unless the Project Agreement says otherwise. If a dispute comes up, both sides will first try in good faith to resolve it for 30 days after written notice. If that does not work, the courts of India will have exclusive jurisdiction. Either side may still ask a court for urgent relief to protect confidential information or intellectual property.
+                These terms and any Project Agreement are governed by the laws of India, unless the Project Agreement says otherwise. If a dispute comes up, both sides will first try in good faith to resolve it for 30 days after written notice. If that does not work, the courts in Maharashtra, India will have exclusive jurisdiction. Either side may still ask a court for urgent relief to protect confidential information or intellectual property.
               </p>
             </section>
 
@@ -299,7 +302,8 @@ export default function TermsConditionsPage({ onNavigate }) {
               <div className="policy-contact-simple">
                 <p><strong>NailedItBro</strong></p>
                 <p>Email: <a href={`mailto:${EMAIL}`} className="policy-link">{EMAIL}</a></p>
-                <p>Address: Nailed It Bro Studio, India</p>
+                <p>Operating Base: Remote-first studio · Maharashtra, India</p>
+                <p className="policy-note">Contracting and postal correspondence details are provided on all written Project Agreements and invoices.</p>
               </div>
             </section>
           </div>

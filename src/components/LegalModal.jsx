@@ -82,7 +82,7 @@ export default function LegalModal({ isOpen, onClose, initialTab = 'privacy' }) 
           {activeTab === 'privacy' && (
             <div className="legal-modal__pane">
               <h4>Privacy Policy</h4>
-              <p className="legal-modal__date">Effective Date: January 1, 2026</p>
+              <p className="legal-modal__date">Effective Date: December 2, 2026</p>
               <p>
                 At <strong>Nailed It Bro Studio</strong> (&quot;Nailed It Bro&quot;, &quot;we&quot;, &quot;our&quot;, &quot;us&quot;), we uphold strict standards of client confidentiality, privacy, and data security. This Privacy Policy details our practices concerning information collection, usage, and protection in compliance with GDPR, CCPA, and global data privacy regulations.
               </p>
@@ -104,7 +104,7 @@ export default function LegalModal({ isOpen, onClose, initialTab = 'privacy' }) 
           {activeTab === 'terms' && (
             <div className="legal-modal__pane">
               <h4>Terms & Conditions</h4>
-              <p className="legal-modal__date">Effective Date: January 1, 2026</p>
+              <p className="legal-modal__date">Effective Date: December 2, 2026</p>
               <p>
                 By accessing or collaborating with <strong>Nailed It Bro Studio</strong>, you agree to these Terms & Conditions governing our bespoke engineering, design systems, autonomous intelligence agents, and digital studio services.
               </p>
@@ -126,7 +126,7 @@ export default function LegalModal({ isOpen, onClose, initialTab = 'privacy' }) 
           {activeTab === 'cookies' && (
             <div className="legal-modal__pane">
               <h4>Cookie & Storage Policy</h4>
-              <p className="legal-modal__date">Effective Date: January 1, 2026</p>
+              <p className="legal-modal__date">Effective Date: December 2, 2026</p>
               <p>
                 Our digital platforms prioritize user autonomy. We utilize minimal local storage and essential session cookies strictly required for theme persistence, motion accessibility preferences (reduced motion), and smooth navigation states.
               </p>
